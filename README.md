@@ -1,7 +1,7 @@
 - 👋 Hi, I’m @veressc, love ML | AI | programming. 
 - 👀 I’m interested in Cars, AI & ML and aviation
 - 📫 How to reach me: 
-Telegram -- @Veresscq  
+Telegram -- @Veressc_ML 
 email: corsairsv@gmail.com
 
 
